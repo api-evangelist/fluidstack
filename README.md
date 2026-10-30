@@ -1,4 +1,4 @@
-# Fluidstack (fluidstack)
+# Fluidstack
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,87 +66,110 @@
 
 Fluidstack is an AI cloud platform that builds and operates high-performance, single-tenant GPU clusters for top AI labs, governments, and enterprises. Founded in 2017 out of Oxford University and now headquartered in New York City, Fluidstack manages more than 100,000 GPUs across its global network and has been selected by customers including Anthropic, Meta, Mistral, Poolside, Black Forest Labs, and Character.AI. Its core offering combines on-demand bare-metal GPU clusters (including thousands of NVIDIA H200s with InfiniBand) with managed Kubernetes and managed Slurm orchestration layers, Lighthouse observability, and human-on-call site reliability. Fluidstack exposes a global REST Management API (api.atlas.fluidstack.io/api/v1alpha1) and the fluidctl CLI for managing organizations, projects, regions, clusters, instances, members, invitations, and SSH keys. The platform is GDPR, SOC 2 Type 2, and ISO 27001 certified, and was awarded ClusterMAX Gold by SemiAnalysis.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/fluidstack/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/fluidstack/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · GPU · Cloud · Compute · Infrastructure · Machine Learning · Foundation Models · Training · Inference · Kubernetes · Slurm · Bare Metal
 
-## Scope
+## Fluidstack on APIs.io
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** 3rd-Party
+Everything profiled for Fluidstack is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fluidstack/](https://apis.io/providers/fluidstack/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (7)
 
-- AI
-- Artificial Intelligence
-- GPU
-- Cloud
-- Compute
-- Infrastructure
-- Machine Learning
-- Foundation Models
-- Training
-- Inference
-- Kubernetes
-- Slurm
-- Bare Metal
-- NVIDIA
-- InfiniBand
-- Data Centers
+- [Fluidstack Clusters API](https://apis.io/apis/fluidstack/fluidstack-clusters-api/) — The Clusters API from Fluidstack — 1 operation(s) for clusters.
+- [Fluidstack Instances API](https://apis.io/apis/fluidstack/fluidstack-instances-api/) — The Instances API from Fluidstack — 2 operation(s) for instances.
+- [Fluidstack Invitations API](https://apis.io/apis/fluidstack/fluidstack-invitations-api/) — The Invitations API from Fluidstack — 2 operation(s) for invitations.
+- [Fluidstack Members API](https://apis.io/apis/fluidstack/fluidstack-members-api/) — The Members API from Fluidstack — 2 operation(s) for members.
+- [Fluidstack Organizations API](https://apis.io/apis/fluidstack/fluidstack-organizations-api/) — The Organizations API from Fluidstack — 1 operation(s) for organizations.
+- [Fluidstack Regions API](https://apis.io/apis/fluidstack/fluidstack-regions-api/) — The Regions API from Fluidstack — 1 operation(s) for regions.
+- [Fluidstack User API](https://apis.io/apis/fluidstack/fluidstack-user-api/) — The User API from Fluidstack — 2 operation(s) for user.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-25
-- **Modified:** 2026-05-25
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Fluidstack Management API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The global Fluidstack Management API (v1alpha1) for managing GPU cloud resources. Exposes regions, clusters, organizations, members, invitations, instances, and user SSH keys. Uses bearer token authentication, optional X-PROJECT-ID header scoping for instance listings, and is served from https://api.atlas.fluidstack.io/api/v1alpha1.
+- [Fluidstack Agentic Access](https://apis.io/agentic-access/fluidstack/fluidstack-agentic-access/)
 
-- **Human URL:** [https://docs.fluidstack.io/api-reference/management-api](https://docs.fluidstack.io/api-reference/management-api)
-- **Base URL:** `https://api.atlas.fluidstack.io/api/v1alpha1`
+#### Collections (8)
 
-#### Tags
+Postman and Open Collection request collections.
 
-- AI
-- GPU
-- Cloud
-- Compute
-- Clusters
-- Instances
-- Management
+- [Management Clusters API](https://apis.io/collections/fluidstack/open-fluidstack-clusters-api/)
+- [Management Clusters Instances API](https://apis.io/collections/fluidstack/open-fluidstack-instances-api/)
+- [Management Clusters Invitations API](https://apis.io/collections/fluidstack/open-fluidstack-invitations-api/)
+- [Management API](https://apis.io/collections/fluidstack/open-fluidstack-management-api/)
+- [Management Clusters Members API](https://apis.io/collections/fluidstack/open-fluidstack-members-api/)
+- [Management Clusters Organizations API](https://apis.io/collections/fluidstack/open-fluidstack-organizations-api/)
+- [Management Clusters Regions API](https://apis.io/collections/fluidstack/open-fluidstack-regions-api/)
+- [Management Clusters User API](https://apis.io/collections/fluidstack/open-fluidstack-user-api/)
 
-#### Properties
+#### Security (2)
 
-- [Documentation](https://docs.fluidstack.io/api-reference/management-api)
-- [OpenAPI](openapi/fluidstack-management-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/fluidstack-management-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/fluidstack-management-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](https://docs.fluidstack.io/redocusaurus/management-api.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+Authentication, trust centre, and vulnerability disclosure.
 
-## Common Properties
+- [Fluidstack Authentication](https://apis.io/security/fluidstack/fluidstack-authentication/)
+- [Fluidstack Domain Security](https://apis.io/security/fluidstack/fluidstack-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.fluidstack.io)
-- [Portal](https://docs.fluidstack.io)
 - [Documentation](https://docs.fluidstack.io/getting-started/overview)
-- [Getting Started](https://docs.fluidstack.io/getting-started/overview)
-- [Documentation](https://docs.fluidstack.io/projects/overview)
-- [Documentation](https://docs.fluidstack.io/kubernetes/overview)
-- [Documentation](https://docs.fluidstack.io/slurm/overview)
-- [Documentation](https://docs.fluidstack.io/lighthouse/overview)
-- [Documentation](https://docs.fluidstack.io/api-reference/management-api)
-- [SDK](https://docs.fluidstack.io/cli-reference/fluidctl)
-- [About](https://www.fluidstack.io/about-us/about)
+- [Getting started](https://docs.fluidstack.io/getting-started/overview)
 - [Blog](https://www.fluidstack.io/about-us/blog)
-- [Careers](https://www.fluidstack.io/about-us/careers)
-- [Contact](https://www.fluidstack.io/contact)
-- [LinkedIn](https://www.linkedin.com/company/fluidstack)
-- [Twitter](https://twitter.com/fluidstackio)
-- [Features](undefined)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** info@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 26.7** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 47.2 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 50.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 23.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fluidstack/](https://apis.io/providers/fluidstack/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fluidstack: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fluidstack/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
