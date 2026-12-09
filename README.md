@@ -92,6 +92,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Fluidstack Agentic Access](https://apis.io/agentic-access/fluidstack/fluidstack-agentic-access/)
 
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [Cluster](https://apis.io/schemas/fluidstack/fluidstack-cluster/)
+- [Instance](https://apis.io/schemas/fluidstack/fluidstack-instance/)
+- [Invitation](https://apis.io/schemas/fluidstack/fluidstack-invitation/)
+- [Organization](https://apis.io/schemas/fluidstack/fluidstack-organization/)
+- [OrganizationMember](https://apis.io/schemas/fluidstack/fluidstack-organization-member/)
+- [Region](https://apis.io/schemas/fluidstack/fluidstack-region/)
+- [SSHKey](https://apis.io/schemas/fluidstack/fluidstack-sshkey/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fluidstack Context](https://apis.io/jsonld/fluidstack/fluidstack-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -104,6 +122,12 @@ Postman and Open Collection request collections.
 - [Management Clusters Organizations API](https://apis.io/collections/fluidstack/open-fluidstack-organizations-api/)
 - [Management Clusters Regions API](https://apis.io/collections/fluidstack/open-fluidstack-regions-api/)
 - [Management Clusters User API](https://apis.io/collections/fluidstack/open-fluidstack-user-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fluidstack API Rules](https://apis.io/rules/fluidstack/fluidstack-rules/)
 
 #### Security (2)
 
@@ -123,18 +147,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 26.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 47.2 |
-| Contract governance | 0.0 |
+| Contract quality | 48.2 |
+| Contract governance | 13.6 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 50.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 23.0** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -145,7 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -157,8 +181,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — AI & Biometrics
+**Regulatory alignment 5.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fluidstack/](https://apis.io/providers/fluidstack/).
 
